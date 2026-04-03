@@ -30,6 +30,14 @@ AgDR solves this by requiring agents to document decisions in a structured, huma
 
 ## Quick Start
 
+### One-Line Install (any tool)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/me2resh/agent-decision-record/main/install.sh | bash -s -- --all
+```
+
+See the **[Installation Guide](INSTALL.md)** for per-tool options.
+
 ### Install as Claude Code Plugin
 
 ```bash
@@ -149,6 +157,8 @@ your-project/
 - History preserved if project is forked
 
 ## Tools & Integrations
+
+For step-by-step setup with each tool, see the **[Installation Guide](INSTALL.md)**.
 
 | Tool | Format | Location |
 |------|--------|----------|
